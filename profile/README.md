@@ -36,7 +36,6 @@
 
 ## Links
 
-- Live deployment: [chat.kkuczewski.xyz](https://chat.kkuczewski.xyz)
 - Web workspace: [ensemble-agent/ensemble](https://github.com/ensemble-agent/ensemble)
 - Native client: [ensemble-agent/native-client](https://github.com/ensemble-agent/native-client)
 - Container images: [ensemble](https://github.com/ensemble-agent/ensemble/pkgs/container/ensemble) · [ensemble-acp-session](https://github.com/ensemble-agent/ensemble/pkgs/container/ensemble-acp-session)
